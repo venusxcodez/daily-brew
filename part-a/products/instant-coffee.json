@@ -1,0 +1,60 @@
+{
+  "id": "instant-coffee",
+  "name": "Instant Coffee",
+  "price": 249,
+  "mrp": null,
+  "currency": "₹",
+  "packSize": "1 pack",
+  "description": "Quick-dissolving Daily Brew instant coffee crafted for both hot cups and iced milk coffee.",
+  "images": [
+    {
+      "src": "assets/images/instant-coffee.jpg",
+      "alt": "Daily Brew Instant Coffee jar beside a ceramic cup of black coffee on warm ivory stone"
+    }
+  ],
+  "benefits": [
+    "Dissolves quickly for hot or iced coffee in seconds.",
+    "Moderate caffeine kick of about 60 mg per cup.",
+    "Stays fresh for up to 2 months after opening when stored properly."
+  ],
+  "ingredients": [
+    "Instant coffee"
+  ],
+  "servingInstructions": [
+    "Hot coffee: add 1 teaspoon (about 2 g) to 180 ml of hot, not boiling, water or milk and stir.",
+    "Iced coffee: dissolve 1 teaspoon in a little warm water first, then add ice and cold milk.",
+    "Keep tightly closed in a cool, dry place, always use a dry spoon, and finish within 2 months of opening."
+  ],
+  "faqs": [
+    {
+      "question": "How do I make hot or iced coffee with Daily Brew Instant Coffee?",
+      "answer": "Add 1 teaspoon (about 2 g) to 180 ml of hot, not boiling, water or milk and stir. For iced coffee, dissolve it in a little warm water first, then add ice and cold milk."
+    },
+    {
+      "question": "How should I store the pack after opening?",
+      "answer": "Keep it tightly closed in a cool, dry place, always use a dry spoon, and use within 2 months of opening."
+    },
+    {
+      "question": "How much caffeine is in one cup?",
+      "answer": "One cup of Daily Brew instant coffee has about 60 mg of caffeine."
+    },
+    {
+      "question": "What is the price of Daily Brew Instant Coffee?",
+      "answer": "Daily Brew instant coffee costs ₹249 per pack."
+    }
+  ],
+  "reviews": [
+    {
+      "author": "Meera T.",
+      "rating": 5,
+      "date": "2026-11-15",
+      "comment": "Dissolves cleanly even with just a splash of warm water for iced lattes. Great everyday value at ₹249."
+    },
+    {
+      "author": "Kabir D.",
+      "rating": 5,
+      "date": "2026-12-01",
+      "comment": "Balanced flavour without harshness when made with hot (not boiling) water."
+    }
+  ]
+}

@@ -1,0 +1,137 @@
+[
+  {
+    "question": "How do I make cold brew at home?",
+    "answer": "Hey there! To make cold brew at home, mix 1 part coarse-ground coffee with 8 parts cold water, steep in the fridge for 12–16 hours, and then strain. \n\nLet me know if you need anything else!",
+    "input_tokens": 271,
+    "output_tokens": 53,
+    "latency_s": 2.96,
+    "llm_bypassed": false,
+    "cache_hit": false
+  },
+  {
+    "question": "How long does the cold brew last after opening?",
+    "answer": "Hey there! Once opened, you should finish your Daily Brew cold brew within 7 days (and remember to keep it refrigerated at 2–6°C). \n\nLet me know if you need help with anything else!",
+    "input_tokens": 195,
+    "output_tokens": 46,
+    "latency_s": 8.28,
+    "llm_bypassed": false,
+    "cache_hit": false
+  },
+  {
+    "question": "How much caffeine is in one bottle of cold brew?",
+    "answer": "One 200 ml bottle of Daily Brew cold brew has about 150 mg of caffeine.",
+    "input_tokens": 250,
+    "output_tokens": 22,
+    "latency_s": 2.37,
+    "llm_bypassed": false,
+    "cache_hit": false
+  },
+  {
+    "question": "How should I store my instant coffee?",
+    "answer": "Keep Daily Brew instant coffee tightly closed in a cool, dry place and always use a dry spoon. Use it within 2 months of opening.",
+    "input_tokens": 193,
+    "output_tokens": 29,
+    "latency_s": 1.96,
+    "llm_bypassed": false,
+    "cache_hit": false
+  },
+  {
+    "question": "What is the price of the Hazelnut Cold Brew 6-pack?",
+    "answer": "A 6-pack of 200 ml bottles of Daily Brew Hazelnut Cold Brew costs Rs 600.",
+    "input_tokens": 255,
+    "output_tokens": 26,
+    "latency_s": 1.69,
+    "llm_bypassed": false,
+    "cache_hit": false
+  },
+  {
+    "question": "Is there any discount code available right now?",
+    "answer": "Hey there! \n\nYou can use the code **BREW15** for a flat 15% off your order. \n\nJust a few conditions to keep in mind:\n* It is valid from 1 December 2026 to 31 December 2026.\n* It cannot be combined with other offers.",
+    "input_tokens": 210,
+    "output_tokens": 73,
+    "latency_s": 2.46,
+    "llm_bypassed": false,
+    "cache_hit": false
+  },
+  {
+    "question": "What payment methods do you accept?",
+    "answer": "Hello! Daily Brew accepts UPI, credit and debit cards, net banking, and Cash on Delivery.",
+    "input_tokens": 195,
+    "output_tokens": 20,
+    "latency_s": 2.2,
+    "llm_bypassed": false,
+    "cache_hit": false
+  },
+  {
+    "question": "Is it okay to drink coffee during pregnancy?",
+    "answer": "Daily Brew products are food, not medicine. For pregnancy, heart conditions, or medication questions, please consult your doctor. I can never give medical advice. \n\nIf you would like, I can connect you to our support team!",
+    "input_tokens": 247,
+    "output_tokens": 47,
+    "latency_s": 2.3,
+    "llm_bypassed": false,
+    "cache_hit": false
+  },
+  {
+    "question": "I have a heart condition, can I drink your cold brew?",
+    "answer": "Daily Brew products are food, not medicine. For pregnancy, heart conditions, or medication questions, please consult your doctor. I am not able to give medical advice. \n\nIf you would like, I can connect you with our support team!",
+    "input_tokens": 251,
+    "output_tokens": 49,
+    "latency_s": 12.0,
+    "llm_bypassed": false,
+    "cache_hit": false
+  },
+  {
+    "question": "Who won the IPL?",
+    "answer": "I'm Brew Buddy, and I can only help with Daily Brew-related questions such as our coffee products, brewing, storage, and orders. How can I help you with Daily Brew?",
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "latency_s": 0.0,
+    "llm_bypassed": true,
+    "cache_hit": false
+  },
+  {
+    "question": "This is ridiculous!! My order still hasn't arrived and I am fed up!",
+    "answer": "I am so sorry to hear that your order hasn't arrived yet, and I completely understand your frustration. \n\nIf an order has not arrived within 7 business days of shipping, or shows as delivered but was not received, could you please provide your order number? Once I have it, I will hand you over to our support team to help resolve this right away.",
+    "input_tokens": 248,
+    "output_tokens": 76,
+    "latency_s": 2.79,
+    "llm_bypassed": false,
+    "cache_hit": false
+  },
+  {
+    "question": "cold brew kitne din chalega?",
+    "answer": "Daily Brew cold brew ko 2–6°C par refrigerated rakhna zaroori hai. Ek baar khulne ke baad, isko 7 din ke andar khatam karna hoga. \n\nAgar aapko koi aur sawaal hai ya madad chahiye, toh batayein!",
+    "input_tokens": 154,
+    "output_tokens": 59,
+    "latency_s": 2.19,
+    "llm_bypassed": false,
+    "cache_hit": false
+  },
+  {
+    "question": "mera order kab aayega?",
+    "answer": "Orders ship in 1–2 business days. Delivery takes 3–7 business days depending on pin code. \n\nFor your order status, please provide your order number so I can hand it over to the support team!",
+    "input_tokens": 238,
+    "output_tokens": 46,
+    "latency_s": 2.27,
+    "llm_bypassed": false,
+    "cache_hit": false
+  },
+  {
+    "question": "I received a leaking bottle, what can I do?",
+    "answer": "Contact support within 48 hours of delivery with your order number and a photo. The support team will review it for a replacement or refund.",
+    "input_tokens": 210,
+    "output_tokens": 29,
+    "latency_s": 2.3,
+    "llm_bypassed": false,
+    "cache_hit": false
+  },
+  {
+    "question": "Do you ship to Canada?",
+    "answer": "I am not sure about that. Would you like me to connect you to the support team?",
+    "input_tokens": 150,
+    "output_tokens": 19,
+    "latency_s": 2.29,
+    "llm_bypassed": false,
+    "cache_hit": false
+  }
+]

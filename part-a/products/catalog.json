@@ -1,0 +1,46 @@
+[
+  {
+    "id": "classic-cold-brew",
+    "name": "Classic Cold Brew",
+    "price": 540,
+    "mrp": 600,
+    "currency": "₹",
+    "packSize": "6 × 200 ml bottles",
+    "tagline": "Ready-to-drink, unsweetened black coffee.",
+    "image": "assets/images/classic-cold-brew.jpg",
+    "alt": "Daily Brew Classic Cold Brew 200 ml dark amber bottle on warm ivory stone"
+  },
+  {
+    "id": "hazelnut-cold-brew",
+    "name": "Hazelnut Cold Brew",
+    "price": 600,
+    "mrp": null,
+    "currency": "₹",
+    "packSize": "6 × 200 ml bottles",
+    "tagline": "Ready-to-drink cold brew with hazelnut flavour.",
+    "image": "assets/images/hazelnut-cold-brew.jpg",
+    "alt": "Daily Brew Hazelnut Cold Brew 200 ml bottle with roasted hazelnuts on warm ivory stone"
+  },
+  {
+    "id": "instant-coffee",
+    "name": "Instant Coffee",
+    "price": 249,
+    "mrp": null,
+    "currency": "₹",
+    "packSize": "1 pack",
+    "tagline": "Quick-dissolving coffee for hot or iced cups.",
+    "image": "assets/images/instant-coffee.jpg",
+    "alt": "Daily Brew Instant Coffee jar beside a ceramic cup of black coffee on warm ivory stone"
+  },
+  {
+    "id": "coffee-beans",
+    "name": "Coffee Beans",
+    "price": 399,
+    "mrp": null,
+    "currency": "₹",
+    "packSize": "250 g pack",
+    "tagline": "Medium roast whole coffee beans.",
+    "image": "assets/images/coffee-beans.jpg",
+    "alt": "Daily Brew Coffee Beans 250 g pouch with medium-roast coffee beans on warm ivory stone"
+  }
+]

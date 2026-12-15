@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Product Details — Daily Brew</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=DM+Serif+Display&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <div id="offer-banner" class="offer-banner" hidden></div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand-logo">Daily Brew</a>
+      <nav class="site-nav" aria-label="Main navigation">
+        <a href="index.html#catalog" class="nav-link">All Products</a>
+        <a href="product.html?id=classic-cold-brew" class="nav-link">Classic</a>
+        <a href="product.html?id=hazelnut-cold-brew" class="nav-link">Hazelnut</a>
+        <a href="product.html?id=instant-coffee" class="nav-link">Instant</a>
+        <a href="product.html?id=coffee-beans" class="nav-link">Beans</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container product-page">
+    <nav class="breadcrumb" aria-label="Breadcrumb">
+      <a href="index.html">Home</a>
+      <span aria-hidden="true">/</span>
+      <span id="breadcrumb-name">Loading…</span>
+    </nav>
+
+    <div id="product-error" class="error-box" hidden></div>
+
+    <article id="product-detail" class="product-detail" hidden>
+      <section class="product-overview">
+        <div id="product-gallery" class="product-gallery"></div>
+        <div class="product-summary">
+          <p id="product-pack" class="eyebrow"></p>
+          <h1 id="product-name"></h1>
+          <div class="price-row">
+            <span id="product-price" class="product-price-lg"></span>
+            <span id="product-mrp" class="product-mrp" hidden></span>
+          </div>
+          <p id="product-description" class="product-description"></p>
+
+          <div class="detail-block">
+            <h2>Benefits</h2>
+            <ul id="product-benefits" class="detail-list"></ul>
+          </div>
+
+          <div class="detail-block">
+            <h2>Ingredients</h2>
+            <ul id="product-ingredients" class="detail-list"></ul>
+          </div>
+
+          <div class="detail-block">
+            <h2>Serving &amp; Storage Instructions</h2>
+            <ol id="product-serving" class="detail-list ordered"></ol>
+          </div>
+        </div>
+      </section>
+
+      <section class="product-extra">
+        <div class="faq-section">
+          <div class="section-header">
+            <p class="eyebrow">Common Questions</p>
+            <h2>Frequently Asked Questions</h2>
+          </div>
+          <div id="product-faqs" class="faq-list"></div>
+        </div>
+
+        <div class="reviews-section">
+          <div class="section-header">
+            <p class="eyebrow">Customer Notes</p>
+            <h2>Reviews</h2>
+          </div>
+          <div id="product-reviews" class="reviews-grid"></div>
+        </div>
+      </section>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <p class="brand-logo footer-brand">Daily Brew</p>
+        <p class="footer-note">Direct-to-Consumer Specialty Coffee</p>
+      </div>
+      <p class="footer-note">Ships in 1–2 business days · 48-hour damaged item review</p>
+    </div>
+  </footer>
+
+  <script src="js/offer-banner.js"></script>
+  <script src="js/product-detail.js"></script>
+  <script src="js/chatbot.js"></script>
+</body>
+</html>

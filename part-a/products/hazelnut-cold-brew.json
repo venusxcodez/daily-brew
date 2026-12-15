@@ -1,0 +1,62 @@
+{
+  "id": "hazelnut-cold-brew",
+  "name": "Hazelnut Cold Brew",
+  "price": 600,
+  "mrp": null,
+  "currency": "₹",
+  "packSize": "6 × 200 ml bottles",
+  "description": "Ready-to-drink Daily Brew cold brew coffee finished with a balanced roasted hazelnut flavour.",
+  "images": [
+    {
+      "src": "assets/images/hazelnut-cold-brew.jpg",
+      "alt": "Daily Brew Hazelnut Cold Brew 200 ml bottle with roasted hazelnuts on warm ivory stone"
+    }
+  ],
+  "benefits": [
+    "Ready-to-drink cold brew with a smooth hazelnut flavour.",
+    "Convenient 200 ml single-serve bottles for home or work.",
+    "Approximately 150 mg of caffeine per 200 ml bottle."
+  ],
+  "ingredients": [
+    "Cold-brewed coffee",
+    "Water",
+    "Hazelnut flavour"
+  ],
+  "servingInstructions": [
+    "Shake gently and serve chilled or over ice.",
+    "Keep refrigerated at 2–6°C.",
+    "Once opened, finish within 7 days."
+  ],
+  "faqs": [
+    {
+      "question": "What does Hazelnut Cold Brew taste like?",
+      "answer": "It is ready-to-drink cold brew coffee paired with a smooth hazelnut flavour."
+    },
+    {
+      "question": "How should I store it?",
+      "answer": "Keep Daily Brew cold brew refrigerated at 2–6°C. Once opened, finish within 7 days."
+    },
+    {
+      "question": "How much caffeine is in each bottle?",
+      "answer": "One 200 ml bottle of Daily Brew cold brew has about 150 mg of caffeine."
+    },
+    {
+      "question": "What is the pack size and price?",
+      "answer": "A 6-pack of 200 ml bottles costs ₹600."
+    }
+  ],
+  "reviews": [
+    {
+      "author": "Rohan K.",
+      "rating": 5,
+      "date": "2026-11-22",
+      "comment": "The hazelnut note is subtle and aromatic—not overly artificial. Tastes great over ice."
+    },
+    {
+      "author": "Priya V.",
+      "rating": 4,
+      "date": "2026-12-03",
+      "comment": "Very smooth cold brew and super convenient 200 ml bottles."
+    }
+  ]
+}

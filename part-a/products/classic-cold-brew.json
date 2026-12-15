@@ -1,0 +1,61 @@
+{
+  "id": "classic-cold-brew",
+  "name": "Classic Cold Brew",
+  "price": 540,
+  "mrp": 600,
+  "currency": "₹",
+  "packSize": "6 × 200 ml bottles",
+  "description": "Ready-to-drink, unsweetened black cold brew coffee crafted for smooth everyday refreshment.",
+  "images": [
+    {
+      "src": "assets/images/classic-cold-brew.jpg",
+      "alt": "Daily Brew Classic Cold Brew 200 ml dark amber bottle on warm ivory stone"
+    }
+  ],
+  "benefits": [
+    "Ready to drink straight from the bottle with zero prep time.",
+    "Unsweetened black coffee with no added sugar.",
+    "Approximately 150 mg of caffeine per 200 ml bottle."
+  ],
+  "ingredients": [
+    "Cold-brewed coffee",
+    "Water"
+  ],
+  "servingInstructions": [
+    "Serve chilled straight from the refrigerator or pour over ice.",
+    "Keep refrigerated at 2–6°C.",
+    "Once opened, finish within 7 days."
+  ],
+  "faqs": [
+    {
+      "question": "How should I store Classic Cold Brew?",
+      "answer": "Keep Daily Brew cold brew refrigerated at 2–6°C. Once opened, finish within 7 days."
+    },
+    {
+      "question": "How much caffeine is in one bottle?",
+      "answer": "One 200 ml bottle of Daily Brew cold brew has about 150 mg of caffeine."
+    },
+    {
+      "question": "Is Classic Cold Brew sweetened?",
+      "answer": "No. Daily Brew Classic Cold Brew is ready-to-drink, unsweetened black coffee."
+    },
+    {
+      "question": "What is included in a pack and how fast does it ship?",
+      "answer": "Each order includes a 6-pack of 200 ml bottles at ₹540 (MRP ₹600). Orders ship in 1–2 business days and delivery takes 3–7 business days depending on your pin code."
+    }
+  ],
+  "reviews": [
+    {
+      "author": "Aarav M.",
+      "rating": 5,
+      "date": "2026-11-18",
+      "comment": "Clean, smooth black coffee without bitterness. Having six 200 ml bottles chilled in the fridge makes weekday mornings effortless."
+    },
+    {
+      "author": "Neha S.",
+      "rating": 5,
+      "date": "2026-11-29",
+      "comment": "Love that it is unsweetened and consistent every single bottle."
+    }
+  ]
+}

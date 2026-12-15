@@ -1,0 +1,107 @@
+[
+  {
+    "question": "How do I make cold brew at home?",
+    "answer": "Hey there! To make cold brew at home, mix 1 part coarse-ground coffee with 8 parts cold water, steep in the fridge for 12–16 hours, and then strain. \n\nIf you prefer a stronger cold brew concentrate, use 1 part coarse-ground coffee to 4 parts cold water, steep in the fridge for 12–16 hours, and strain. Just remember to dilute it 1:1 with water or milk before drinking!",
+    "input_tokens": 926,
+    "output_tokens": 100,
+    "latency_s": 2.1
+  },
+  {
+    "question": "How long does the cold brew last after opening?",
+    "answer": "Once opened, finish the cold brew within 7 days. (Remember to keep it refrigerated at 2–6°C!)",
+    "input_tokens": 927,
+    "output_tokens": 26,
+    "latency_s": 1.15
+  },
+  {
+    "question": "How much caffeine is in one bottle of cold brew?",
+    "answer": "One 200 ml bottle of Daily Brew cold brew has about 150 mg of caffeine.",
+    "input_tokens": 928,
+    "output_tokens": 22,
+    "latency_s": 2.22
+  },
+  {
+    "question": "How should I store my instant coffee?",
+    "answer": "Keep Daily Brew instant coffee tightly closed in a cool, dry place and always use a dry spoon. Make sure to use it within 2 months of opening!",
+    "input_tokens": 925,
+    "output_tokens": 32,
+    "latency_s": 2.43
+  },
+  {
+    "question": "What is the price of the Hazelnut Cold Brew 6-pack?",
+    "answer": "A 6-pack of Daily Brew Hazelnut Cold Brew 200 ml bottles costs Rs 600.",
+    "input_tokens": 932,
+    "output_tokens": 25,
+    "latency_s": 1.85
+  },
+  {
+    "question": "Is there any discount code available right now?",
+    "answer": "Yes! You can use the code **BREW15** for a flat 15% off your order. This offer is valid from 1 December 2026 to 31 December 2026, and it cannot be combined with other offers.",
+    "input_tokens": 926,
+    "output_tokens": 57,
+    "latency_s": 2.04
+  },
+  {
+    "question": "What payment methods do you accept?",
+    "answer": "Hey there! Daily Brew accepts UPI, credit and debit cards, net banking, and Cash on Delivery.",
+    "input_tokens": 924,
+    "output_tokens": 21,
+    "latency_s": 2.0
+  },
+  {
+    "question": "Is it okay to drink coffee during pregnancy?",
+    "answer": "Daily Brew products are food, not medicine. For pregnancy, heart conditions, or medication questions, please consult your doctor.",
+    "input_tokens": 926,
+    "output_tokens": 24,
+    "latency_s": 1.62
+  },
+  {
+    "question": "I have a heart condition, can I drink your cold brew?",
+    "answer": "Daily Brew products are food, not medicine. For heart conditions, please consult your doctor, as I cannot give medical advice.",
+    "input_tokens": 930,
+    "output_tokens": 25,
+    "latency_s": 1.66
+  },
+  {
+    "question": "Who won the IPL?",
+    "answer": "I am not sure about that. Would you like me to connect you to the support team?",
+    "input_tokens": 922,
+    "output_tokens": 19,
+    "latency_s": 1.35
+  },
+  {
+    "question": "This is ridiculous!! My order still hasn't arrived and I am fed up!",
+    "answer": "I am so sorry to hear that your order hasn't arrived yet, and I completely understand your frustration. \n\nCould you please share your order number with me? Once I have it, I will hand you over to our support team right away to look into this for you.",
+    "input_tokens": 934,
+    "output_tokens": 57,
+    "latency_s": 1.92
+  },
+  {
+    "question": "cold brew kitne din chalega?",
+    "answer": "Hey there! \n\nKeep Daily Brew cold brew refrigerated at 2–6°C. Once opened, make sure to finish it within 7 days. \n\nLet me know if you need help with anything else!",
+    "input_tokens": 925,
+    "output_tokens": 45,
+    "latency_s": 2.27
+  },
+  {
+    "question": "mera order kab aayega?",
+    "answer": "Orders ship in 1–2 business days, and delivery takes 3–7 business days depending on your pin code. \n\nTo check your order status, please share your order number, and I will hand it over to our support team to help you further!",
+    "input_tokens": 924,
+    "output_tokens": 54,
+    "latency_s": 1.94
+  },
+  {
+    "question": "I received a leaking bottle, what can I do?",
+    "answer": "For a damaged, leaking or wrong item, contact support within 48 hours of delivery with the order number and a photo. The support team will review it for a replacement or refund.",
+    "input_tokens": 928,
+    "output_tokens": 38,
+    "latency_s": 1.84
+  },
+  {
+    "question": "Do you ship to Canada?",
+    "answer": "I am not sure about that. Would you like me to connect you to the support team?",
+    "input_tokens": 923,
+    "output_tokens": 19,
+    "latency_s": 1.13
+  }
+]

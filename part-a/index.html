@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Daily Brew — Specialty Cold Brew, Instant Coffee &amp; Beans</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=DM+Serif+Display&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <div id="offer-banner" class="offer-banner" hidden></div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand-logo">Daily Brew</a>
+      <nav class="site-nav" aria-label="Main navigation">
+        <a href="index.html#catalog" class="nav-link">Shop</a>
+        <a href="product.html?id=classic-cold-brew" class="nav-link">Cold Brew</a>
+        <a href="product.html?id=coffee-beans" class="nav-link">Beans</a>
+        <a href="index.html#craft" class="nav-link">Our Craft</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-inner">
+        <div class="hero-copy">
+          <p class="eyebrow">Small-Batch Specialty Coffee</p>
+          <h1>Everyday coffee, crafted with quiet precision.</h1>
+          <p class="hero-lead">
+            Ready-to-drink cold brew, quick-dissolving instant coffee, and medium-roast beans
+            delivered across India in 3–7 business days.
+          </p>
+          <a href="#catalog" class="btn btn-primary">Explore the Collection</a>
+        </div>
+        <div class="hero-card">
+          <p class="hero-card-label">Dispatch &amp; Delivery</p>
+          <ul class="hero-specs">
+            <li>Ships in 1–2 business days</li>
+            <li>Cold brew kept chilled at 2–6°C</li>
+            <li>UPI, cards, net banking &amp; COD</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="catalog" class="catalog-section">
+      <div class="container">
+        <div class="section-header">
+          <p class="eyebrow">The Collection</p>
+          <h2>Four Daily Essentials</h2>
+        </div>
+        <div id="product-grid" class="product-grid" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <section id="craft" class="craft-section">
+      <div class="container craft-grid">
+        <article class="craft-item">
+          <h3>Cold-Steeped Clarity</h3>
+          <p>Ready-to-drink 200 ml bottles with ~150 mg caffeine per bottle, kept refrigerated at 2–6°C.</p>
+        </article>
+        <article class="craft-item">
+          <h3>Home Brew Versatility</h3>
+          <p>Medium-roast 250 g beans suited for 1:8 cold brew or 1:4 concentrate steeped 12–16 hours.</p>
+        </article>
+        <article class="craft-item">
+          <h3>Transparent Support</h3>
+          <p>Questions about storage, brewing, or orders? Ask Brew Buddy anytime in the bottom-right corner.</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <p class="brand-logo footer-brand">Daily Brew</p>
+        <p class="footer-note">Direct-to-Consumer Specialty Coffee</p>
+      </div>
+      <p class="footer-note">Ships in 1–2 business days · 48-hour damaged item review</p>
+    </div>
+  </footer>
+
+  <script src="js/offer-banner.js"></script>
+  <script src="js/home.js"></script>
+  <script src="js/chatbot.js"></script>
+</body>
+</html>

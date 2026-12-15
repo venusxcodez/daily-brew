@@ -1,0 +1,60 @@
+{
+  "id": "coffee-beans",
+  "name": "Coffee Beans",
+  "price": 399,
+  "mrp": null,
+  "currency": "₹",
+  "packSize": "250 g pack",
+  "description": "Medium-roast Daily Brew coffee beans in a 250 g pack, ideal for brewing cold brew or your daily cup at home.",
+  "images": [
+    {
+      "src": "assets/images/coffee-beans.jpg",
+      "alt": "Daily Brew Coffee Beans 250 g pouch with medium-roast coffee beans on warm ivory stone"
+    }
+  ],
+  "benefits": [
+    "Medium roast profile for balanced body and aroma.",
+    "Ideal for home cold brew (1:8 standard or 1:4 concentrate).",
+    "250 g pack sized for fresh home brewing."
+  ],
+  "ingredients": [
+    "Medium-roast coffee beans"
+  ],
+  "servingInstructions": [
+    "For cold brew at home: mix 1 part coarse-ground coffee with 8 parts cold water, steep in the fridge for 12–16 hours, then strain.",
+    "For a stronger cold brew concentrate: use 1 part coarse-ground coffee to 4 parts cold water, steep 12–16 hours, strain, and dilute 1:1 with water or milk before drinking.",
+    "Store beans in an airtight container away from sunlight and use within 4 weeks of opening."
+  ],
+  "faqs": [
+    {
+      "question": "What ratio should I use to make cold brew at home?",
+      "answer": "Mix 1 part coarse-ground coffee with 8 parts cold water, steep in the fridge for 12–16 hours, then strain."
+    },
+    {
+      "question": "How do I make a stronger cold brew concentrate?",
+      "answer": "Use 1 part coarse-ground coffee to 4 parts cold water, steep in the fridge for 12–16 hours, strain, and dilute 1:1 with water or milk before drinking."
+    },
+    {
+      "question": "How should I store the coffee beans?",
+      "answer": "Store coffee beans in an airtight container away from sunlight and use within 4 weeks of opening."
+    },
+    {
+      "question": "What is the roast level and pack size?",
+      "answer": "Daily Brew coffee beans are medium roast and sold in 250 g packs at ₹399."
+    }
+  ],
+  "reviews": [
+    {
+      "author": "Vikram R.",
+      "rating": 5,
+      "date": "2026-11-26",
+      "comment": "Ground coarse at home with the 1:8 cold brew recipe and it came out super clean and chocolatey."
+    },
+    {
+      "author": "Ananya P.",
+      "rating": 4,
+      "date": "2026-12-05",
+      "comment": "Reliable medium roast in a fresh 250 g pack. Works great for 1:4 concentrate too."
+    }
+  ]
+}
