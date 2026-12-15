@@ -2,118 +2,126 @@
 
 ## 1. Project Overview
 
-Daily Brew is a fictional Direct-to-Consumer (D2C) coffee brand.
+Daily Brew is a fictional Direct-to-Consumer (D2C) specialty coffee brand built as a technical internship selection assignment. It consists of two integrated parts:
 
-This project consists of two independent components:
+- **Part A (Storefront & Product Experience):** A mobile-first, JSON-driven storefront and reusable product detail template with a date-controlled promotional offer banner (`BREW15`) and an embedded Brew Buddy chat widget.
+- **Part B (Brew Buddy AI Support Assistant):** A Python-based customer support assistant featuring a JSON knowledge base, keyword retrieval, LLM bypass for out-of-scope queries, in-memory response caching, token/latency tracking, and baseline-vs-improved evaluation.
 
-- Part A: A reusable, JSON-driven product page with a dynamic promotional offer banner.
-- Part B: Brew Buddy, an AI-powered customer support assistant with cost and performance optimizations.
+---
 
-The project is being developed as part of a technical internship selection assignment.
+## 2. Project Structure
 
-## 2. Technology Stack
+```text
+daily-brew/
+├── .env                    # Local API keys (git-ignored)
+├── .env.example            # Placeholder environment variable names
+├── .gitignore              # Excludes .env, caches, and OS/IDE files
+├── AGENTS.md               # Project rules and conventions for contributors/agents
+├── ARCHITECTURE.md         # System architecture notes
+├── README.md               # High-level project summary
+├── part-a/
+│   ├── index.html          # Storefront home page
+│   ├── product.html        # Reusable product detail template (?id=<slug>)
+│   ├── server.py           # Built-in Python HTTP server + POST /api/chat endpoint
+│   ├── css/styles.css      # Mobile-first editorial stylesheet
+│   ├── js/
+│   │   ├── offer-banner.js # Loads offers.json and enforces validity dates
+│   │   ├── home.js         # Renders product cards from catalog.json
+│   │   ├── product-detail.js # Loads individual product JSON, FAQs, and reviews
+│   │   └── chatbot.js      # Floating Brew Buddy widget calling /api/chat
+│   ├── config/offers.json  # Promotional offer configuration (BREW15)
+│   ├── products/           # catalog.json + per-product JSON files
+│   └── assets/images/      # Consistent product photography (.jpg)
+└── part-b/
+    ├── kb/                 # 17 JSON knowledge-base entries (kb-001.json–kb-017.json)
+    ├── eval/
+    │   ├── questions.txt   # 15 evaluation questions
+    │   └── expected.md     # Expected answer criteria for manual evaluation
+    ├── results/            # Saved evaluation outputs (results_baseline.json, results_improved.json)
+    └── src/
+        ├── kb_loader.py    # Loads and validates all KB JSON files
+        ├── retriever.py    # Keyword normalization, specificity scoring, top-3 retrieval
+        ├── baseline.py     # Naive full-KB baseline (supports --test and --provider)
+        ├── improved.py     # Retrieval + LLM bypass + in-memory caching
+        └── providers/
+            ├── gemini_provider.py      # Google Gen AI SDK integration
+            └── openrouter_provider.py  # OpenRouter OpenAI-compatible integration
+```
 
-### Part A
-- HTML
-- CSS
-- JavaScript
-- JSON
+---
 
-### Part B
-- Python
-- JSON-based knowledge base
-- LLM APIs
-- Python-based retrieval and caching
-- Python-based evaluation
+## 3. Tech Stack
 
-Prefer simple, maintainable implementations.
+- **Part A Frontend:** HTML5, CSS3 (`DM Serif Display` & `DM Sans`), Vanilla JavaScript, JSON.
+- **Part A Backend / API Bridge:** Python built-in `http.server` (`ThreadingHTTPServer`) delegating `/api/chat` to `part-b/src/improved.py`.
+- **Part B Backend & Evaluation:** Python 3, `python-dotenv`, `google-genai`, `openai` (for OpenRouter's OpenAI-compatible API).
+- **AI Models:**
+  - Google Gemini: `gemini-2.5-flash` (free tier)
+  - OpenRouter: `google/gemma-4-26b-a4b-it:free` (`:free`-enforced)
 
-Do not introduce frameworks or libraries unless they provide a clear benefit.
+---
 
-## 3. Development Approach
+## 4. Setup Instructions
 
-Work incrementally.
+### Dependencies
+Install the required Python packages:
 
-- Implement only the specific feature requested.
-- Do not attempt to build the entire project in one task.
-- Explain the purpose of a change before implementing it.
-- Explain important functions and technical decisions.
-- Wait for testing and approval before moving to the next feature.
-- Preserve existing working functionality.
+```powershell
+pip install python-dotenv google-genai openai
+```
 
-## 4. Coding Guidelines
+### Environment Variables
+Copy or edit the root `.env` file and add your keys manually:
 
-- Write readable and modular code.
-- Use meaningful variable and function names.
-- Add comments where they improve understanding.
-- Handle errors appropriately.
-- Avoid unnecessary abstractions.
-- Avoid duplicating code.
-- Keep frontend product information separate from presentation.
-- Keep API credentials outside source code.
-- Use environment variables for secrets.
+```env
+GEMINI_API_KEY=
+OPENROUTER_API_KEY=
+GROQ_API_KEY=
+```
 
-## 5. AI Integration Guidelines
+### Running Commands (from `d:\daily-brew`)
 
-- Keep model-provider integration separate from chatbot business logic.
-- Make it possible to switch between supported cloud model providers.
-- Record actual token usage whenever the provider exposes it.
-- Clearly distinguish actual usage from estimated token counts.
-- Never invent token usage, latency or cost measurements.
-- Do not expose API keys in logs or GitHub.
+- **Start the Part A storefront & Brew Buddy API server:**
+  ```powershell
+  python part-a/server.py
+  ```
+  Then open `http://127.0.0.1:8000/` in a browser.
 
-## 6. Part B Requirements
+- **Test Part B KB loader and retriever locally (no API calls):**
+  ```powershell
+  python part-b/src/kb_loader.py
+  python part-b/src/retriever.py
+  ```
 
-The chatbot must:
+- **Run a single-question Part B baseline test:**
+  ```powershell
+  python part-b/src/baseline.py --test
+  python part-b/src/baseline.py --provider openrouter --test
+  ```
 
-- Load information from the knowledge base.
-- Retrieve relevant entries instead of sending the entire knowledge base.
-- Handle suitable order-related questions without calling an LLM.
-- Cache previously generated answers.
-- Record response latency and token usage.
-- Support baseline versus improved implementation comparisons.
-- Follow the knowledge-base restrictions and avoid unsupported claims.
-- Never provide medical advice.
+- **Run full 15-question Part B evaluations:**
+  ```powershell
+  python part-b/src/baseline.py
+  python part-b/src/improved.py
+  ```
 
-Preserve the original baseline implementation separately from the improved implementation.
+---
 
-## 7. Part A Requirements
+## 5. Coding Conventions
 
-The product page must:
+- Keep product details, FAQs, reviews, and promotional offers in JSON files (`part-a/products/`, `part-a/config/`), separate from HTML, CSS, and JavaScript.
+- Keep LLM provider integrations inside `part-b/src/providers/` separate from chatbot business logic (`baseline.py`, `improved.py`).
+- Reuse existing modules (`kb_loader.py`, `retriever.py`, `improved.py`) instead of duplicating code.
+- Write readable, modular functions with clear names, concise docstrings, and explicit error handling.
+- Use `pathlib.Path` relative to `__file__` so scripts run reliably from any working directory.
+- Record actual API token counts (`prompt_token_count` / `prompt_tokens`, `candidates_token_count` / `completion_tokens`) and latency without inventing or estimating metrics.
 
-- Load product information from JSON files.
-- Use the same template for multiple products.
-- Support at least two products.
-- Load promotional offers from a configuration file.
-- Display offers only within their configured validity dates.
-- Work properly at 375px mobile width.
+---
 
-Do not hardcode product-specific information into the HTML template.
+## 6. Important Restrictions
 
-## 8. Testing and Verification
-
-- Test every feature after implementation.
-- Do not assume generated code is correct.
-- Report errors honestly.
-- Do not claim a feature works without testing it.
-- Do not modify evaluation results to improve reported performance.
-
-## 9. Scope Restrictions
-
-Unless explicitly requested, do not introduce any libraries, frameworks or technologies.
-
-## 10. Communication
-
-For every implementation task:
-
-1. Explain what will be created.
-2. Explain why it is needed.
-3. Identify the files that will be modified.
-4. Implement only the requested task.
-5. Explain the important code.
-6. Provide commands to test it.
-7. Report the results and any limitations.
-
-The developer is learning the implementation and must understand the code.
-
-Do not prioritize complexity over clarity.
+- **Never expose API keys:** Keep secrets in `.env` (git-ignored), never print or log keys, and never place API keys in frontend JavaScript.
+- **Do not hardcode product or offer content:** Product specs, pricing, FAQs, and promotional dates belong in JSON.
+- **Do not unnecessarily change existing working functionality:** Preserve `part-b/kb/`, `part-b/eval/`, `part-b/src/baseline.py`, and saved evaluation results unless explicitly asked.
+- **Do not introduce paid APIs or models without approval:** Use only the explicitly configured free-tier models (`gemini-2.5-flash` and `:free`-validated OpenRouter models), with no paid fallbacks or automatic model routing.
+- **Never give medical advice:** Brew Buddy must follow `kb-003` and advise customers to consult a doctor for medical, pregnancy, or heart-condition questions.

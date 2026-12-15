@@ -41,7 +41,9 @@ a {
   text-decoration: none;
 }
 
-h1, h2, h3 {
+h1,
+h2,
+h3 {
   margin: 0 0 0.5rem;
   font-family: var(--font-heading);
   font-weight: 400;
@@ -231,7 +233,7 @@ p {
   padding-left: 18px;
 }
 
-.hero-specs li + li {
+.hero-specs li+li {
   margin-top: 6px;
 }
 
@@ -435,7 +437,7 @@ p {
   padding-left: 20px;
 }
 
-.detail-list li + li {
+.detail-list li+li {
   margin-top: 6px;
 }
 
@@ -712,7 +714,8 @@ p {
 /* Responsive Breakpoints (Mobile-first: 375px & 430px base) */
 @media (min-width: 640px) {
   .container {
-    padding: 0 24px;
+    padding-left: 24px;
+    padding-right: 24px;
   }
 
   .product-grid {
